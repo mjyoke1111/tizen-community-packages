@@ -7,7 +7,7 @@ on:
     # job (about a minute and ~280 API calls on the 1000/hour repo budget),
     # so an upstream release lands in a bundle within two hours instead of
     # the next night.
-    - cron: '23 */2 * * *'
+    - cron: '23 6 * * 1' # weekly (UTC)
   # A merged PR is a push to main. Bot commits made with GITHUB_TOKEN never
   # trigger workflows, so the state/README commit below can't loop.
   # Only what shapes the bundle or catalog.json: a merge of docs, the README
