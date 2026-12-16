@@ -5,6 +5,10 @@
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-green.svg)](../../issues)
 [![Tizen](https://img.shields.io/badge/Platform-Tizen-lightgrey.svg)](https://www.tizen.org/)
 [![Community](https://img.shields.io/badge/Community-Driven-orange.svg)](#)
+[![Version](https://img.shields.io/github/v/tag/mjyoke1111/tizen-community-packages?style=for-the-badge&color=F6B13E&label=Version)](https://github.com/mjyoke1111/tizen-community-packages/tags)
+[![GitHub Stars](https://img.shields.io/github/stars/mjyoke1111/tizen-community-packages?style=for-the-badge&color=FBBF24&label=Stars)](https://github.com/mjyoke1111/tizen-community-packages/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/mjyoke1111/tizen-community-packages?style=for-the-badge&color=38BDF8&label=Forks)](https://github.com/mjyoke1111/tizen-community-packages/network/members)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=071222&labelColor=0B192E)](https://buymeacoffee.com/mjyoke1111)
 
 > **Community-curated bundles of Tizen applications (`.wgt` and `.tpk` packages)**:  
 > compiled into single, convenient releases for easier installation and testing on your Tizen devices.
@@ -455,3 +459,14 @@ This repository (including the bundling scripts and metadata) is licensed under 
 
 Each included application retains its **original license**.  
 Please refer to the source links in the *Current Packages* table for individual licensing information.
+
+## Support
+
+<p align="center">
+  If <strong>Tizen Community Packages</strong> saves you time, consider supporting ongoing development:
+</p>
+<p align="center">
+  <a href="https://buymeacoffee.com/mjyoke1111" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="48">
+  </a>
+</p>
